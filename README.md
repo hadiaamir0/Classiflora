@@ -50,7 +50,6 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-The app will open automatically in your browser at `localhost:8501`.
 
 ## Deployment
 
