@@ -17,7 +17,7 @@ classiflora takes the classic Iris dataset and turns it into a full interactive 
 | **Predict** | Choose a trained model, adjust flower measurements via sliders, and get a live species prediction with confidence scores |
 | **Dataset & EDA** | Explore the raw dataset — summary statistics, scatter plots, and feature distributions by species |
 | **Model Comparison** | Side-by-side accuracy, precision, recall, and F1 score across all four models |
-| **About** | Project summary and tech stack |
+
 
 ## Models compared
 
