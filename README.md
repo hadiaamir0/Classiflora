@@ -53,7 +53,7 @@ streamlit run app.py
 
 ## Deployment
 
-Deployed via [Streamlit Community Cloud](https://share.streamlit.io), connected directly to this GitHub repository. Any push to `main` redeploys automatically.
+Deployed via [Streamlit Community Cloud](https://share.streamlit.io)
 
 ## Dataset
 
