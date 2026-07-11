@@ -2,8 +2,7 @@
 
 A machine learning web application that classifies iris flower species — **Setosa**, **Versicolor**, and **Virginica** — from sepal and petal measurements. Built to demonstrate a complete, honest ML workflow: data exploration, multi-model training, fair evaluation, and an interactive prediction interface.
 
-**Live app:** _add your Streamlit Cloud link here after deployment_
-**Repository:** github.com/hadiaamir0/classiflora
+
 
 ---
 
